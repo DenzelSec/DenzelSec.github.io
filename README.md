@@ -12,13 +12,15 @@ What's Inside
 • Interactive Navigation & Utilities: Sticky navbar with smooth scrolling, home logo link, active section tracking via IntersectionObserver, and one-click clipboard email copy.
 
 Project Structure
-DenzelSec.github.io/
-├── assets/
-│   ├── docs/
-│   └── img/
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-└── index.html
+## How It Connects
+```mermaid
+flowchart LR
+    A[index.html] --> B[css/style.css]
+    A --> C[js/main.js]
+    A --> D[assets/img/profile.jpeg]
+    A --> E[assets/docs/Denzel_Basaya_CV.pdf]
+    B --> F[GitHub Pages Live Site]
+    C --> F
+```
+
 

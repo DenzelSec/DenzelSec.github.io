@@ -12,4 +12,13 @@ What's Inside
 • Interactive Navigation & Utilities: Sticky navbar with smooth scrolling, home logo link, active section tracking via IntersectionObserver, and one-click clipboard email copy.
 
 Project Structure
+DenzelSec.github.io/
+├── assets/
+│   ├── docs/
+│   └── img/
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+└── index.html
 
